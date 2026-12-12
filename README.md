@@ -17,11 +17,11 @@ I like systems whose state you can see. Development environments you can open wi
 ## Concept spotlight
 
 <!-- AUTO:SPOTLIGHT:START -->
-**Data storytelling**: **[Salary_Decoder](https://github.com/GVaishanth/Salary_Decoder)**
+**Local-first development tools**: **[Volt](https://github.com/GVaishanth/Volt)** · **[Live ↗](https://gvaishanth.github.io/Volt/)**
 
-Notebooks that turn messy inputs (salary breakups, spending logs, chat exports) into stories you can act on.
+A development environment that lives entirely in the browser. Workspaces persist in OPFS, so no account or backend is ever required.
 
-`Jupyter Notebook` · last push 29 Jun 2026
+`TypeScript` · last push 01 Aug 2026
 
 <sub>Rotates daily across shipped work. Updated by a scheduled GitHub Action.</sub>
 <!-- AUTO:SPOTLIGHT:END -->
@@ -73,7 +73,7 @@ A local-first development environment that runs entirely in the browser. Workspa
 <!-- AUTO:RECENT:START -->
 | Project | Focus | Last push |
 |:--|:--|:--|
-| **[Neon-Dodge](https://github.com/GVaishanth/Neon-Dodge)** ([demo ↗](https://gvaishanth.github.io/Neon-Dodge/)) | Project | 11 Dec 2026 |
+| **[Neon-Dodge](https://github.com/GVaishanth/Neon-Dodge)** ([demo ↗](https://gvaishanth.github.io/Neon-Dodge/)) | Project | 12 Dec 2026 |
 | **[VelvetStack](https://github.com/GVaishanth/VelvetStack)** ([demo ↗](https://gvaishanth.github.io/VelvetStack/)) | Poker, Rummy & UNO | 08 Nov 2026 |
 | **[LEXICON](https://github.com/GVaishanth/LEXICON)** ([demo ↗](https://gvaishanth.github.io/LEXICON/)) | A Formal Archive For Word Puzzles. | 07 Nov 2026 |
 | **[Computer-Cricket](https://github.com/GVaishanth/Computer-Cricket)** ([demo ↗](https://gvaishanth.github.io/Computer-Cricket/game.html)) | A Python-based interactive hand cricket simulation game which includes toss mechanics, adaptive AI behavior, and various rule-based modes such as Normal, Crazy, Insane, and B10. It emphasizes modular programming, user interaction, and complex conditional logic to create an engaging command-line gaming experience. Now, deployed as a staic website. | 06 Nov 2026 |
