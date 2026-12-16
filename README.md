@@ -73,11 +73,11 @@ A local-first development environment that runs entirely in the browser. Workspa
 <!-- AUTO:RECENT:START -->
 | Project | Focus | Last push |
 |:--|:--|:--|
-| **[Neon-Dodge](https://github.com/GVaishanth/Neon-Dodge)** ([demo ↗](https://gvaishanth.github.io/Neon-Dodge/)) | Project | 15 Dec 2026 |
+| **[Grid-Break](https://github.com/GVaishanth/Grid-Break)** ([demo ↗](https://gvaishanth.github.io/Grid-Break/)) | A futuristic circuit puzzle game where players route signals, solve logic-based challenges, and master increasingly complex electronic networks. | 16 Dec 2026 |
+| **[Neon-Dodge](https://github.com/GVaishanth/Neon-Dodge)** ([demo ↗](https://gvaishanth.github.io/Neon-Dodge/)) | Project | 16 Dec 2026 |
 | **[VelvetStack](https://github.com/GVaishanth/VelvetStack)** ([demo ↗](https://gvaishanth.github.io/VelvetStack/)) | Poker, Rummy & UNO | 08 Nov 2026 |
 | **[LEXICON](https://github.com/GVaishanth/LEXICON)** ([demo ↗](https://gvaishanth.github.io/LEXICON/)) | A Formal Archive For Word Puzzles. | 07 Nov 2026 |
 | **[Computer-Cricket](https://github.com/GVaishanth/Computer-Cricket)** ([demo ↗](https://gvaishanth.github.io/Computer-Cricket/game.html)) | A Python-based interactive hand cricket simulation game which includes toss mechanics, adaptive AI behavior, and various rule-based modes such as Normal, Crazy, Insane, and B10. It emphasizes modular programming, user interaction, and complex conditional logic to create an engaging command-line gaming experience. Now, deployed as a staic website. | 06 Nov 2026 |
-| **[GALAXIA](https://github.com/GVaishanth/GALAXIA)** ([demo ↗](https://gvaishanth.github.io/GALAXIA/)) | An original browser space game with two modes: a fixed-screen arcade shooter and an open-space exploration prototype. | 05 Nov 2026 |
 
 **Active over the last 90 days:** `JavaScript` · `HTML` · `TypeScript` · `Python`
 
