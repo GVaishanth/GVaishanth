@@ -1,11 +1,11 @@
 [
   {
-    "name": "Neon-Dodge",
-    "html_url": "https://github.com/GVaishanth/Neon-Dodge",
-    "homepage": "https://gvaishanth.github.io/Neon-Dodge/",
-    "description": "",
-    "language": "JavaScript",
-    "pushed_at": "2026-12-21T18:39:00Z"
+    "name": "ETERNIX",
+    "html_url": "https://github.com/GVaishanth/ETERNIX",
+    "homepage": "https://gvaishanth.github.io/ETERNIX/",
+    "description": "Visionary: 3D open-world street racing completely on browser.",
+    "language": "TypeScript",
+    "pushed_at": "2026-12-22T15:01:48Z"
   },
   {
     "name": "GVaishanth",
@@ -13,7 +13,15 @@
     "homepage": "",
     "description": "",
     "language": "Python",
-    "pushed_at": "2026-12-21T11:39:56Z"
+    "pushed_at": "2026-12-22T11:16:51Z"
+  },
+  {
+    "name": "Neon-Dodge",
+    "html_url": "https://github.com/GVaishanth/Neon-Dodge",
+    "homepage": "https://gvaishanth.github.io/Neon-Dodge/",
+    "description": "",
+    "language": "JavaScript",
+    "pushed_at": "2026-12-21T18:39:00Z"
   },
   {
     "name": "Grid-Break",
@@ -62,14 +70,6 @@
     "description": "A modern chess platform built for everyone. Play live matches, test your strategy, and sharpen your chess knowledge.",
     "language": "TypeScript",
     "pushed_at": "2026-11-02T02:06:40Z"
-  },
-  {
-    "name": "ETERNIX",
-    "html_url": "https://github.com/GVaishanth/ETERNIX",
-    "homepage": "https://gvaishanth.github.io/ETERNIX/",
-    "description": "Visionary: 3D open-world street racing completely on browser.",
-    "language": "TypeScript",
-    "pushed_at": "2026-10-19T08:58:07Z"
   },
   {
     "name": "ADAS",
