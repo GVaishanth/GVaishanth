@@ -17,11 +17,11 @@ I like systems whose state you can see. Development environments you can open wi
 ## Concept spotlight
 
 <!-- AUTO:SPOTLIGHT:START -->
-**Local-first development tools**: **[Volt](https://github.com/GVaishanth/Volt)** · **[Live ↗](https://gvaishanth.github.io/Volt/)**
+**Peer-to-peer multiplayer**: **[VelvetStack](https://github.com/GVaishanth/VelvetStack)** · **[Live ↗](https://gvaishanth.github.io/VelvetStack/)**
 
-A development environment that lives entirely in the browser. Workspaces persist in OPFS, so no account or backend is ever required.
+Private card rooms over WebRTC where one host owns the state and every action is an explicit message. No accounts, no central server.
 
-`TypeScript` · last push 01 Aug 2026
+`JavaScript` · last push 08 Nov 2026
 
 <sub>Rotates daily across shipped work. Updated by a scheduled GitHub Action.</sub>
 <!-- AUTO:SPOTLIGHT:END -->
@@ -73,7 +73,7 @@ A local-first development environment that runs entirely in the browser. Workspa
 <!-- AUTO:RECENT:START -->
 | Project | Focus | Last push |
 |:--|:--|:--|
-| **[Neon-Dodge](https://github.com/GVaishanth/Neon-Dodge)** ([demo ↗](https://gvaishanth.github.io/Neon-Dodge/)) | Project | 23 Dec 2026 |
+| **[Neon-Dodge](https://github.com/GVaishanth/Neon-Dodge)** ([demo ↗](https://gvaishanth.github.io/Neon-Dodge/)) | Project | 25 Dec 2026 |
 | **[ETERNIX](https://github.com/GVaishanth/ETERNIX)** ([demo ↗](https://gvaishanth.github.io/ETERNIX/)) | Visionary: 3D open-world street racing completely on browser. | 22 Dec 2026 |
 | **[Grid-Break](https://github.com/GVaishanth/Grid-Break)** ([demo ↗](https://gvaishanth.github.io/Grid-Break/)) | A futuristic circuit puzzle game where players route signals, solve logic-based challenges, and master increasingly complex electronic networks. | 17 Dec 2026 |
 | **[VelvetStack](https://github.com/GVaishanth/VelvetStack)** ([demo ↗](https://gvaishanth.github.io/VelvetStack/)) | Poker, Rummy & UNO | 08 Nov 2026 |
