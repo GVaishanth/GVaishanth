@@ -1,5 +1,21 @@
 [
   {
+    "name": "VB-Makeover-Studio",
+    "html_url": "https://github.com/GVaishanth/VB-Makeover-Studio",
+    "homepage": "https://gvaishanth.github.io/VB-Makeover-Studio/",
+    "description": "",
+    "language": "HTML",
+    "pushed_at": "2026-12-31T07:36:55Z"
+  },
+  {
+    "name": "GVaishanth",
+    "html_url": "https://github.com/GVaishanth/GVaishanth",
+    "homepage": "",
+    "description": "",
+    "language": "Python",
+    "pushed_at": "2026-12-30T11:42:39Z"
+  },
+  {
     "name": "Grid-Break",
     "html_url": "https://github.com/GVaishanth/Grid-Break",
     "homepage": "https://gvaishanth.github.io/Grid-Break/",
@@ -14,14 +30,6 @@
     "description": "",
     "language": "JavaScript",
     "pushed_at": "2026-12-30T04:55:19Z"
-  },
-  {
-    "name": "GVaishanth",
-    "html_url": "https://github.com/GVaishanth/GVaishanth",
-    "homepage": "",
-    "description": "",
-    "language": "Python",
-    "pushed_at": "2026-12-29T12:14:55Z"
   },
   {
     "name": "ETERNIX",
