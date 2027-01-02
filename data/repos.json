@@ -1,5 +1,21 @@
 [
   {
+    "name": "GALAXIA",
+    "html_url": "https://github.com/GVaishanth/GALAXIA",
+    "homepage": "https://gvaishanth.github.io/GALAXIA/",
+    "description": "An original browser space game with two modes: a fixed-screen arcade shooter and an open-space exploration prototype.",
+    "language": "TypeScript",
+    "pushed_at": "2027-01-02T05:02:44Z"
+  },
+  {
+    "name": "GVaishanth",
+    "html_url": "https://github.com/GVaishanth/GVaishanth",
+    "homepage": "",
+    "description": "",
+    "language": "Python",
+    "pushed_at": "2027-01-01T12:29:25Z"
+  },
+  {
     "name": "Neon-Dodge",
     "html_url": "https://github.com/GVaishanth/Neon-Dodge",
     "homepage": "https://gvaishanth.github.io/Neon-Dodge/",
@@ -14,14 +30,6 @@
     "description": "",
     "language": "HTML",
     "pushed_at": "2026-12-31T16:20:50Z"
-  },
-  {
-    "name": "GVaishanth",
-    "html_url": "https://github.com/GVaishanth/GVaishanth",
-    "homepage": "",
-    "description": "",
-    "language": "Python",
-    "pushed_at": "2026-12-31T12:05:14Z"
   },
   {
     "name": "Grid-Break",
@@ -62,14 +70,6 @@
     "description": "A Python-based interactive hand cricket simulation game which includes toss mechanics, adaptive AI behavior, and various rule-based modes such as Normal, Crazy, Insane, and B10. It emphasizes modular programming, user interaction, and complex conditional logic to create an engaging command-line gaming experience. Now, deployed as a staic website.",
     "language": "HTML",
     "pushed_at": "2026-11-06T13:13:59Z"
-  },
-  {
-    "name": "GALAXIA",
-    "html_url": "https://github.com/GVaishanth/GALAXIA",
-    "homepage": "https://gvaishanth.github.io/GALAXIA/",
-    "description": "An original browser space game with two modes: a fixed-screen arcade shooter and an open-space exploration prototype.",
-    "language": "TypeScript",
-    "pushed_at": "2026-11-05T03:12:16Z"
   },
   {
     "name": "CheckMate",

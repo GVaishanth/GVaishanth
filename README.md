@@ -17,11 +17,11 @@ I like systems whose state you can see. Development environments you can open wi
 ## Concept spotlight
 
 <!-- AUTO:SPOTLIGHT:START -->
-**Systems-driven game design**: **[Velocity](https://github.com/GVaishanth/Velocity)** · **[Live ↗](https://gvaishanth.github.io/Velocity/)**
+**Adaptive game AI**: **[Computer-Cricket](https://github.com/GVaishanth/Computer-Cricket)** · **[Live ↗](https://gvaishanth.github.io/Computer-Cricket/game.html)**
 
-An F1 constructor-championship simulator: build the team, make the strategy calls, and live with them over a full season.
+Hand cricket against an opponent that adapts to your patterns, with house-rule variants from Normal to Insane.
 
-`JavaScript` · last push 12 Oct 2026
+`HTML` · last push 06 Nov 2026
 
 <sub>Rotates daily across shipped work. Updated by a scheduled GitHub Action.</sub>
 <!-- AUTO:SPOTLIGHT:END -->
@@ -73,13 +73,13 @@ A local-first development environment that runs entirely in the browser. Workspa
 <!-- AUTO:RECENT:START -->
 | Project | Focus | Last push |
 |:--|:--|:--|
+| **[GALAXIA](https://github.com/GVaishanth/GALAXIA)** ([demo ↗](https://gvaishanth.github.io/GALAXIA/)) | An original browser space game with two modes: a fixed-screen arcade shooter and an open-space exploration prototype. | 02 Jan 2027 |
 | **[Neon-Dodge](https://github.com/GVaishanth/Neon-Dodge)** ([demo ↗](https://gvaishanth.github.io/Neon-Dodge/)) | Project | 01 Jan 2027 |
 | **[VB-Makeover-Studio](https://github.com/GVaishanth/VB-Makeover-Studio)** ([demo ↗](https://gvaishanth.github.io/VB-Makeover-Studio/)) | Project | 31 Dec 2026 |
 | **[Grid-Break](https://github.com/GVaishanth/Grid-Break)** ([demo ↗](https://gvaishanth.github.io/Grid-Break/)) | A futuristic circuit puzzle game where players route signals, solve logic-based challenges, and master increasingly complex electronic networks. | 30 Dec 2026 |
 | **[ETERNIX](https://github.com/GVaishanth/ETERNIX)** ([demo ↗](https://gvaishanth.github.io/ETERNIX/)) | Visionary: 3D open-world street racing completely on browser. | 22 Dec 2026 |
-| **[VelvetStack](https://github.com/GVaishanth/VelvetStack)** ([demo ↗](https://gvaishanth.github.io/VelvetStack/)) | Poker, Rummy & UNO | 08 Nov 2026 |
 
-**Active over the last 90 days:** `JavaScript` · `HTML` · `TypeScript` · `Python`
+**Active over the last 90 days:** `TypeScript` · `JavaScript` · `HTML` · `Python`
 
 <sub>Refreshed daily from public GitHub activity · excludes automated commits to this profile repo.</sub>
 <!-- AUTO:RECENT:END -->
